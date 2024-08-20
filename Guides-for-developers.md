@@ -1,0 +1,1 @@
+This page contains the basic guidelines for developers that want to contribute to PyKOALA!
