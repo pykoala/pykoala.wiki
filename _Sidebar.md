@@ -1,5 +1,5 @@
 Sidebar
 - [[Home]]
 - [[Guides for developers]]
- - [[Check documentaion]]
+ - [[Checking documentation]]
 
